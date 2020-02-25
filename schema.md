@@ -13,7 +13,7 @@ Database Schema
 | created_at      |  datetime | not null                  |
 | updated_at      |  datetime | not null                  |
 
--index on `email, unique: true`
+  *index on `email, unique: true`
 -index on `name, unique: true`
 -index on `session_token, unique: true`
 
