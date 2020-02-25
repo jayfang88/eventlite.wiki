@@ -1,7 +1,7 @@
 Database Schema
 ======
 
-## users
+## `users`
 
 | column name     | data type | details                   |
 |-----------------|:---------:|---------------------------|
@@ -12,8 +12,11 @@ Database Schema
 | session_token   |   string  | not null, indexed, unique |
 | created_at      |  datetime | not null                  |
 | updated_at      |  datetime | not null                  |
+-index on `email, unique: true`
+-index on `name, unique: true`
+-index on `session_token, unique: true`
 
-## events
+## `events`
 
 | column name  | data type | details                        |
 |--------------|:---------:|--------------------------------|
@@ -27,16 +30,21 @@ Database Schema
 | category     |   string  | not null                       |
 | created_at   |  datetime | not null                       |
 | updated_at   |  datetime | not null                       |
+-`organizer_id` references `users`
+-index on `organizer_id`
 
 ## tickets
 
 |  column name | data type | details                        |
 |--------------|:---------:|--------------------------------|
 | id           |  integer  | not null, primary key          |
-| event_id     |  integer  | not null, indexed, foreign key |
 | user_id      |  integer  | not null, indexed, foreign key |
+| event_id     |  integer  | not null, indexed, foreign key |
 | created_at   |  datetime | not null                       |
 | updated_at   |  datetime | not null                       |
+-`user_id` references `users`
+-`event_id` references `events`
+-index on `[:user_id, :event_id], unique: true`
 
 ## bookmarks
 
@@ -47,3 +55,6 @@ Database Schema
 | event_id    |  integer  | not null, indexed, foreign key |
 | created_at  |  datetime | not null                       |
 | updated_at  |  datetime | not null                       |
+-`user_id` references `users`
+-`event_id` references `events`
+-index on `[:user_id, :event_id], unique: true`
