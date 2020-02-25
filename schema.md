@@ -32,8 +32,8 @@ Database Schema
 | created_at   |  datetime | not null                       |
 | updated_at   |  datetime | not null                       |
 
+- index on `title, unique: true`
 - `organizer_id` references `users`
-- index on `title`
 - index on `organizer_id`
 
 ## tickets
