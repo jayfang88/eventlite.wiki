@@ -13,7 +13,7 @@ Database Schema
 | created_at      |  datetime | not null                  |
 | updated_at      |  datetime | not null                  |
 
-  *index on `email, unique: true`
+- index on `email, unique: true`
 - index on `name, unique: true`
 - index on `session_token, unique: true`
 
@@ -31,8 +31,9 @@ Database Schema
 | category     |   string  | not null                       |
 | created_at   |  datetime | not null                       |
 | updated_at   |  datetime | not null                       |
--`organizer_id` references `users`
--index on `organizer_id`
+
+- `organizer_id` references `users`
+- index on `organizer_id`
 
 ## tickets
 
@@ -43,9 +44,10 @@ Database Schema
 | event_id     |  integer  | not null, indexed, foreign key |
 | created_at   |  datetime | not null                       |
 | updated_at   |  datetime | not null                       |
--`user_id` references `users`
--`event_id` references `events`
--index on `[:user_id, :event_id], unique: true`
+
+- `user_id` references `users`
+- `event_id` references `events`
+- index on `[:user_id, :event_id], unique: true`
 
 ## bookmarks
 
@@ -56,6 +58,7 @@ Database Schema
 | event_id    |  integer  | not null, indexed, foreign key |
 | created_at  |  datetime | not null                       |
 | updated_at  |  datetime | not null                       |
--`user_id` references `users`
--`event_id` references `events`
--index on `[:user_id, :event_id], unique: true`
+
+- `user_id` references `users`
+- `event_id` references `events`
+- index on `[:user_id, :event_id], unique: true`
