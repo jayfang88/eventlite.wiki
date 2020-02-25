@@ -14,8 +14,8 @@ Database Schema
 | updated_at      |  datetime | not null                  |
 
   *index on `email, unique: true`
--index on `name, unique: true`
--index on `session_token, unique: true`
+- index on `name, unique: true`
+- index on `session_token, unique: true`
 
 ## `events`
 
