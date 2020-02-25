@@ -22,7 +22,7 @@ Database Schema
 | column name  | data type | details                        |
 |--------------|:---------:|--------------------------------|
 | id           |  integer  | not null, primary key          |
-| title        |   string  | not null                       |
+| title        |   string  | not null, indexed, unique      |
 | location     |   string  | not null                       |
 | starts       |  datetime | not null                       |
 | ends         |  datetime | not null                       |
