@@ -1,3 +1,4 @@
-#Database Schema
+Database Schema
+======
 
 ##test
