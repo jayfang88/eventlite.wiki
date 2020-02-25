@@ -33,6 +33,7 @@ Database Schema
 | updated_at   |  datetime | not null                       |
 
 - `organizer_id` references `users`
+- index on `title`
 - index on `organizer_id`
 
 ## tickets
