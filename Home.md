@@ -1,2 +1,2 @@
-#Eventlite Design Documents
+Eventlite Design Documents
 ======
