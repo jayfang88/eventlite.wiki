@@ -1,4 +1,5 @@
-```{
+```javascript
+{
   entities: {
     users: {
       1: {
@@ -74,4 +75,5 @@
     eventForm: ["Event body cannot be blank"]
   },
   session: { currentUserId: 2 }
-}```
+}
+```
