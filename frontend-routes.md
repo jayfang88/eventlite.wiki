@@ -10,19 +10,20 @@ Our components are organized as follows:
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 - `/`
-  - `Splash`
+  - `EventIndex`
+
 - `/signin`
   - `SessionForm`
 - `/siginin/login`
   - `SessionForm` - cont'd? where we enter pw
-- `feed`
-  - `EventIndex`
-- `users/:userId`
+
+- `/users/:userId`
   - `ProfileComponent` - user's profile
   - `TicketIndex` - (or Events?) should show all tickets/events a user is signed up to attend
     - `TicketIndexItem`
   - `BookmarkIndex` - shows all bookmarks that a user has 'liked/bookmarked'
     - `BookmarkIndexItem`
+
 - `/events/create` - form to create new event (on Eventbrite the path is just /create)
   - `EventForm`
 - `/events/:eventId`
