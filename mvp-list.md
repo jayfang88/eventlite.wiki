@@ -1,6 +1,6 @@
 MVP List
 ===
-Eventlite, an Eventbrite clone, is a event discovery and planning application that allows users to find, create, and buy tickets for events that can be viewed and registered for by other users.
+Eventlite, an Eventbrite clone, is an event discovery and planning application that allows users to find, create, and register for events that can be viewed and bookmarked by other users.
 
 ### 1. Hosting on Heroku (???)
 
