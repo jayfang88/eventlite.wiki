@@ -5,31 +5,22 @@
       1: {
         id: 1,
         email: "jfang@gmail.com",
-        organizedEvents: [1, 3]
+        fname: "Justin",
+        lname: "Fang",
+        organizedEvents: [1, 3],
+        attendingEvents: [1, 2, 3],
+        bookmarkedEvents: [2]
       },
       2: {
         id: 2,
         email: "nathanmendes@gmail.com",
-        organizedEvents: [2]
+        fname: "Nathan",
+        lname: "Mendes",
+        organizedEvents: [2],
+        attendingEvents: [1, 2],
+        bookmarkedEvents: []
       }
     },
-    categories: {
-      1: {
-        id: 1,
-        name: "Business & Professional",
-        description: "business and professional events"
-      }
-      2: {
-        id: 2,
-        name: "Food & Drink",
-        description: "events relating to food and drink"
-      }
-      3: {
-        id: 3,
-        name: "Health & Wellness",
-        description: "events relating to health and wellness"
-      }
-    }
     events: {
       1: {
         id: 1,
@@ -39,7 +30,8 @@
         ends: 2020-04-05 12:30:00,
         description: "Come have a good time",
         organizer_id: 1,
-        category_id: 2
+        category: "Food & Drink",
+        ticket_type: "Free"
       },
       2: {
         id: 2,
@@ -49,7 +41,8 @@
         ends: 2020-03-12 23:59:00,
         description: "Come celebrate Nathan's bday",
         organizer_id: 2,
-        category_id: 1
+        category: "Social",
+        ticket_type: "Paid"
       },
       3: {
         id: 3,
@@ -59,7 +52,8 @@
         ends: 2020-04-19 12:30:00,
         description: "Join us in some refreshing yoga in beautiful GGP",
         organizer_id: 1,
-        category_id: 3
+        category: "Health & Fitness",
+        ticket_type: "Paid"
       }
     },
     tickets: {
@@ -97,8 +91,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    eventForm: ["Event body cannot be blank"]
+    eventForm: ["Event body cannot be blank"]???
   },
-  session: { currentUserId: 2 }
+  session: { currentUserId: 1 }
 }
 ```
