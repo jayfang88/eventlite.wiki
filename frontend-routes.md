@@ -9,11 +9,11 @@ Our components are organized as follows:
     - `Footer`
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
-- `/` - home page, accessible even if `!logged_in`
+- `/` - home page, accessible even if `!logged_in`, splash page is home page of all events
   - `EventIndex`
-- `/signin` - Eventbrite combines Sign up or log in
+- `/signup`
   - `SessionForm`
-- `/siginin/login` - cont'd? where we enter pw
+- `/login`
   - `SessionForm`
 - `/users/:userId`
   - `ProfileComponent` - user's profile
