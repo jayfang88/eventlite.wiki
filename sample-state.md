@@ -29,9 +29,9 @@
         starts: 2020-04-04 12:30:00,
         ends: 2020-04-05 12:30:00,
         description: "Come have a good time",
-        organizer_id: 1,
+        organizerId: 1,
         category: "Food & Drink",
-        ticket_type: "Free"
+        ticketType: "Free"
       },
       2: {
         id: 2,
@@ -40,9 +40,9 @@
         starts: 2020-03-12 20:30:00,
         ends: 2020-03-12 23:59:00,
         description: "Come celebrate Nathan's bday",
-        organizer_id: 2,
+        organizerId: 2,
         category: "Social",
-        ticket_type: "Paid"
+        ticketType: "Paid"
       },
       3: {
         id: 3,
@@ -51,38 +51,38 @@
         starts: 2020-04-19 11:00:00,
         ends: 2020-04-19 12:30:00,
         description: "Join us in some refreshing yoga in beautiful GGP",
-        organizer_id: 1,
+        organizerId: 1,
         category: "Health & Fitness",
-        ticket_type: "Paid"
+        ticketType: "Paid"
       }
     },
     tickets: {
       12: {
         id: 12,
-        user_id: 1,
-        event_id: 2
+        userId: 1,
+        eventId: 2
       },
       13: {
         id: 13,
-        user_id: 2,
-        event_id: 1
+        userId: 2,
+        eventId: 1
       },
       14: {
         id: 14,
-        user_id: 2,
-        event_id: 3
+        userId: 2,
+        eventId: 3
       }
     },
     bookmarks: {
       7: {
         id: 7,
-        user_id: 1,
-        event_id: 2
+        userId: 1,
+        eventId: 2
       },
       8: {
         id: 8,
-        user_id: 2,
-        event_id: 3
+        userId: 2,
+        eventId: 3
       }
     }
   },
