@@ -27,4 +27,4 @@ Backend Routes
 
 ### `bookmarks`
 - `POST /api/events/:event_id/bookmarks` - bookmarks an event
-- `DELETE /api/events/:event_id/bookmarks` -removes bookmark for event
+- `DELETE /api/events/:event_id/bookmarks` - removes bookmark for event
